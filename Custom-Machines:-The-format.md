@@ -1,4 +1,4 @@
-Machine jsons (and variable jsons for them) have to be in the /config/modularmachinery/ folder.
+Machine jsons (and variable jsons for them) have to be in the /config/modularmachinery/machinery/ folder.
 
 The format for defining a machine in json is as follows:
 
