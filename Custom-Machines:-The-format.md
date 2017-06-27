@@ -1,3 +1,28 @@
+The format for defining a machine in json is as follows:
+
+    {
+        "registryname": "yourmachinesregistryname", //HAS to be unique.
+        "localizedname": "however your machine is called when displaying its name", //Only used for display
+        "parts": [ //Array of position + applicable blockstates
+            {
+                "x": 1, //The position, relative to (0, 0, 0) where the controller-block is
+                "y": 1, //Not defining x, y or z means the offset is 0
+                "z": 1,
+                "elements": [ //Array of possible blockstates
+                    //Define specific blockstates with metadata by
+                    //appending @<metadata> after the block's registry name
+                    "minecraft:stone@1"
+                ]
+            },
+            {
+                "y" 2,
+                //instead of an array, you can also specify only 1 blockstate if only 1 is applicable
+                //you can also define a variable here instead of an individual blockstate(s) (next chapter of the wiki)
+                "elements": "minecraft:stone@2"
+            }
+        ]
+    }
+
 As an example for a proper machine definition, let's write up a JSON file for a centrifuge.
 The centrifuge should:
 - Take in up 1 item and produce up to 4 items out of it and potentially a fluid.
@@ -15,6 +40,5 @@ The uppermost 3x3 layer will be again iron bars on all corners, iron blocks on t
 
 Alright, now we got a solid idea of what our machine will look like: Bottom layer should be all kinds of input, output, energy buses/hatches or just machine casings however the player wants to arrange those, the middle layer and upper layer will be some sort of iron block funnel with iron bars reinforcing it, water as actual centrifuge solvent and glass above it so it doesn't splash out. The controller as central piece will be embedded in the middle layer instead of one of the iron blocks.
 
-From that now we write down the JSON for the machine.
-(Now this might seem a bit messy, but we're gonna make it a lot tidier with variables in the next chapter of the wiki)
+From that now we write down the JSON for the machine: (Warning, might be long)
 
