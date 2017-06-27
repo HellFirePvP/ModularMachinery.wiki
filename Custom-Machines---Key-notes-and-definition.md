@@ -25,4 +25,7 @@ Alright, now we got a solid idea of what our machine will look like: Bottom laye
 From that now we write down the JSON for the machine.
 (Now this might seem a bit messy, but we're gonna make it a lot tidier with variables in the next chapter of the wiki!)
 
-//
+`
+{
+    test
+}`
