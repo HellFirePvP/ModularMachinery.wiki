@@ -42,3 +42,223 @@ Alright, now we got a solid idea of what our machine will look like: Bottom laye
 
 From that now we write down the JSON for the machine: (Warning, might be long)
 
+    {
+        "registryname": "centrifuge",
+        "localizedname": "Iron Reinforced Centrifuge",
+        "parts": [
+            {
+                "x": 0,
+                "y": 1,
+                "z": 2,
+                "elements": "minecraft:iron_block"
+            },
+            {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "elements": "minecraft:iron_block"
+            },
+            {
+                "x": -1,
+                "y": 1,
+                "z": 1,
+                "elements": "minecraft:iron_block"
+            },
+            {
+                "x": 1,
+                "y": 1,
+                "z": 1,
+                "elements": "minecraft:iron_block"
+            },
+            {
+                "x": 1,
+                "y": 1,
+                "z": 2,
+                "elements": "minecraft:iron_bars"
+            },
+            {
+                "x": -1,
+                "y": 1,
+                "z": 2,
+                "elements": "minecraft:iron_bars"
+            },
+            {
+                "x": 1,
+                "y": 1,
+                "z": 0,
+                "elements": "minecraft:iron_bars"
+            },
+            {
+                "x": -1,
+                "y": 1,
+                "z": 0,
+                "elements": "minecraft:iron_bars"
+            },
+            {
+                "x": 0,
+                "y": 1,
+                "z": 1,
+                "elements": "minecraft:glass"
+            },
+    
+    
+    
+            {
+                "x": 0,
+                "y": 0,
+                "z": 2,
+                "elements": "minecraft:iron_block"
+            },
+            {
+                "x": -1,
+                "y": 0,
+                "z": 1,
+                "elements": "minecraft:iron_block"
+            },
+            {
+                "x": 1,
+                "y": 0,
+                "z": 1,
+                "elements": "minecraft:iron_block"
+            },
+            {
+                "x": 1,
+                "y": 0,
+                "z": 2,
+                "elements": "minecraft:iron_bars"
+            },
+            {
+                "x": -1,
+                "y": 0,
+                "z": 2,
+                "elements": "minecraft:iron_bars"
+            },
+            {
+                "x": 1,
+                "y": 0,
+                "z": 0,
+                "elements": "minecraft:iron_bars"
+            },
+            {
+                "x": -1,
+                "y": 0,
+                "z": 0,
+                "elements": "minecraft:iron_bars"
+            },
+            {
+                "x": 0,
+                "y": 0,
+                "z": 1,
+                "elements": "minecraft:water"
+            },
+    
+            {
+                "x": 1,
+                "y": -1,
+                "z": 2,
+                "elements": [
+                    "modularmachinery:blockcasing",
+                    "modularmachinery:blockinputitem",
+                    "modularmachinery:blockinputenergy",
+                    "modularmachinery:blockoutputitem",
+                    "modularmachinery:blockoutputfluid"
+                ]
+            },
+            {
+                "x": 0,
+                "y": -1,
+                "z": 2,
+                "elements": [
+                    "modularmachinery:blockcasing",
+                    "modularmachinery:blockinputitem",
+                    "modularmachinery:blockinputenergy",
+                    "modularmachinery:blockoutputitem",
+                    "modularmachinery:blockoutputfluid"
+                ]
+            },
+            {
+                "x": -1,
+                "y": -1,
+                "z": 2,
+                "elements": [
+                    "modularmachinery:blockcasing",
+                    "modularmachinery:blockinputitem",
+                    "modularmachinery:blockinputenergy",
+                    "modularmachinery:blockoutputitem",
+                    "modularmachinery:blockoutputfluid"
+                ]
+            },
+            {
+                "x": 1,
+                "y": -1,
+                "z": 1,
+                "elements": [
+                    "modularmachinery:blockcasing",
+                    "modularmachinery:blockinputitem",
+                    "modularmachinery:blockinputenergy",
+                    "modularmachinery:blockoutputitem",
+                    "modularmachinery:blockoutputfluid"
+                ]
+            },
+            {
+                "x": 0,
+                "y": -1,
+                "z": 1,
+                "elements": [
+                    "modularmachinery:blockcasing",
+                    "modularmachinery:blockinputitem",
+                    "modularmachinery:blockinputenergy",
+                    "modularmachinery:blockoutputitem",
+                    "modularmachinery:blockoutputfluid"
+                ]
+            },
+            {
+                "x": -1,
+                "y": -1,
+                "z": 1,
+                "elements": [
+                    "modularmachinery:blockcasing",
+                    "modularmachinery:blockinputitem",
+                    "modularmachinery:blockinputenergy",
+                    "modularmachinery:blockoutputitem",
+                    "modularmachinery:blockoutputfluid"
+                ]
+            },
+            {
+                "x": 1,
+                "y": -1,
+                "z": 0,
+                "elements": [
+                    "modularmachinery:blockcasing",
+                    "modularmachinery:blockinputitem",
+                    "modularmachinery:blockinputenergy",
+                    "modularmachinery:blockoutputitem",
+                    "modularmachinery:blockoutputfluid"
+                ]
+            },
+            {
+                "x": 0,
+                "y": -1,
+                "z": 0,
+                "elements": [
+                    "modularmachinery:blockcasing",
+                    "modularmachinery:blockinputitem",
+                    "modularmachinery:blockinputenergy",
+                    "modularmachinery:blockoutputitem",
+                    "modularmachinery:blockoutputfluid"
+                ]
+            },
+            {
+                "x": -1,
+                "y": -1,
+                "z": 0,
+                "elements": [
+                    "modularmachinery:blockcasing",
+                    "modularmachinery:blockinputitem",
+                    "modularmachinery:blockinputenergy",
+                    "modularmachinery:blockoutputitem",
+                    "modularmachinery:blockoutputfluid"
+                ]
+            }
+        ]
+    }
