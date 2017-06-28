@@ -3,4 +3,4 @@ This wiki does/will include information on how to define custom machines, variab
 1. [Custom Machines: Important notes](https://github.com/HellFirePvP/ModularMachinery/wiki/Custom-Machines:-Key-notes)
 2. [Custom Machines: The format](https://github.com/HellFirePvP/ModularMachinery/wiki/Custom-Machines:-The-format)
 3. [Custom Machines: Variables](https://github.com/HellFirePvP/ModularMachinery/wiki/Custom-Machines:-Variables)
-4. Defining Machinerecipes
+4. [Custom Machines: Recipes](https://github.com/HellFirePvP/ModularMachinery/wiki/Custom-Machines:-Machine-Recipes)
