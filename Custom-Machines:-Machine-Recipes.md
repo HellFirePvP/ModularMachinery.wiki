@@ -41,6 +41,7 @@ However, there are certain things that have to be set so the recipe can function
                 //the chance-entry exists. This lets you
                 //set the chance a specific item or
                 //fluid is consumed or produced!
+                //Doesn't need to be defined! Will be 100% if not defined!
                 "chance": 0.01
             },
             {
