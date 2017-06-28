@@ -8,17 +8,21 @@ However, there are certain things that have to be set so the recipe can function
         //The machine's registry name
         //This is defined in the machine's json as 'registryname'
         "machine": "centrifuge",
+
         //The amount of time in ticks this recipe takes
         "recipeTime": 20,
+
         //The actual parts that are required for this recipe
         "requirements": [ //An array of said requirements
             {
                 //The Component-Type that's involved
                 //Available types: energy, fluid, item
                 "type": "energy",
+
                 //The type of input/output interaction
                 //Available io-types: input, output
                 "io-type": "input",
+
                 //The component-type 'energy' expects this
                 //entry to determine how much energy per
                 //tick is outputted or consumed
@@ -27,10 +31,12 @@ However, there are certain things that have to be set so the recipe can function
             {
                 "type": "item",
                 "io-type": "output",
+
                 //The item-definition that defines
                 //which item is supposed to be produced
                 //or consumed by this recipe
                 "item": "minecraft:gold_nugget",
+
                 //For 'item' and 'fluid' component-types
                 //the chance-entry exists. This lets you
                 //set the chance a specific item or
@@ -46,14 +52,17 @@ However, there are certain things that have to be set so the recipe can function
             {
                 "type": "fluid",
                 "io-type": "input",
+
                 //The fluid-definition defines which
                 //fluid gets used in the input or
                 //produced in the output
                 "fluid": "lava",
+
                 //The amount of the fluid that gets
                 //consumed or produced in mB
                 //1000 mB (milliBucket) = 1 B (Bucket)
                 "amount": 10,
+
                 //This also can have a chance tag
                 //to define the chance that the fluid
                 //is consumed or produced at all
