@@ -5,6 +5,7 @@ The format for defining a machine in json is as follows:
     {
         "registryname": "yourmachinesregistryname", //HAS to be unique.
         "localizedname": "however your machine is called when displaying its name", //Only used for display
+        "requires-blueprint": true, //Set to true to make the machine require the blueprint for it in the controller's gui in order to function at all.
         "parts": [ //Array of position + applicable blockstates
             {
                 "x": 1, //The position, relative to (0, 0, 0) where the controller-block is
