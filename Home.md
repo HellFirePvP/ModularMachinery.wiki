@@ -7,6 +7,5 @@ _Keep in mind to update ModularMachinery as there might be documentation for fun
 3. [Custom Machines: Variables](https://github.com/HellFirePvP/ModularMachinery/wiki/Custom-Machines:-Variables)
 4. [Custom Machines: Recipes](https://github.com/HellFirePvP/ModularMachinery/wiki/Custom-Machines:-Machine-Recipes)
 5. [Custom Machines: Recipe Adapters](https://github.com/HellFirePvP/ModularMachinery/wiki/Custom-Machines:-Recipe-Adapters)
-
 6. V1.3+ [Custom Machines: NBT Checking & Setting [Advanced]](https://github.com/HellFirePvP/ModularMachinery/wiki/Custom-Machines:-NBT-Checking-&-Setting-%5BAdvanced%5D)
 7. V1.3+ [Custom Machines: Recipe Sorting](https://github.com/HellFirePvP/ModularMachinery/wiki/Custom-Machines:-Recipe-Sorting)
