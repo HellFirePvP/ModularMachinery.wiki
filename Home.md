@@ -11,4 +11,4 @@ _Keep in mind to update ModularMachinery as there might be documentation for fun
 7. [Custom Machines: Recipe Sorting](https://github.com/HellFirePvP/ModularMachinery/wiki/7.-Custom-Machines:-Recipe-Sorting)
 8. [Custom Machines: Machine Format Position Permutations [Advanced]](https://github.com/HellFirePvP/ModularMachinery/wiki/8.-Custom-Machines:-Machine-Format---Position-Permutations-%5BAdvanced%5D)
 9. [Custom Machines: Machine Colors](https://github.com/HellFirePvP/ModularMachinery/wiki/9.-Custom-Machines:-Machine-Colors)
-10. Version 1.4+ [Custom Machines: Structure To JSON Tool](https://github.com/HellFirePvP/ModularMachinery/wiki/10.-Custom-Machines:-Structure-To-JSON-Tool-%5BAdvanced%5D)
+10. Version 1.4+ [Custom Machines: Structure To JSON Tool [Advanced]](https://github.com/HellFirePvP/ModularMachinery/wiki/10.-Custom-Machines:-Structure-To-JSON-Tool-%5BAdvanced%5D)
