@@ -12,4 +12,4 @@ _Keep in mind to update ModularMachinery as there might be documentation for fun
 8. [Custom Machines: Machine Format Position Permutations [Advanced]](https://github.com/HellFirePvP/ModularMachinery/wiki/8.-Custom-Machines:-Machine-Format---Position-Permutations-%5BAdvanced%5D)
 9. [Custom Machines: Machine Colors](https://github.com/HellFirePvP/ModularMachinery/wiki/9.-Custom-Machines:-Machine-Colors)
 10. [Custom Machines: Structure To JSON Tool [Advanced]](https://github.com/HellFirePvP/ModularMachinery/wiki/10.-Custom-Machines:-Structure-To-JSON-Tool-%5BAdvanced%5D)
-11. Version 1.5+ [Custom Machines: Furnace Fuel as Item-Input](https://github.com/HellFirePvP/ModularMachinery/wiki/11.-Custom-Machines:-Furnace-Fuel-as-Item-Input)
+11. [Custom Machines: Furnace Fuel as Item-Input](https://github.com/HellFirePvP/ModularMachinery/wiki/11.-Custom-Machines:-Furnace-Fuel-as-Item-Input)
