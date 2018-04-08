@@ -14,3 +14,4 @@ _Keep in mind to update ModularMachinery as there might be documentation for fun
 10. [Custom Machines: Structure To JSON Tool [Advanced]](https://github.com/HellFirePvP/ModularMachinery/wiki/10.-Custom-Machines:-Structure-To-JSON-Tool-%5BAdvanced%5D)
 11. [Custom Machines: Furnace Fuel as Item-Input](https://github.com/HellFirePvP/ModularMachinery/wiki/11.-Custom-Machines:-Furnace-Fuel-as-Item-Input)
 12. [Custom Machines: Crafttweaker Recipe definitions [Advanced]](https://github.com/HellFirePvP/ModularMachinery/wiki/12.-Crafttweaker-Recipe-definitions-%5BAdvanced%5D)
+13. [Custom Machines: Recipe Modifiers [Advanced]](https://github.com/HellFirePvP/ModularMachinery/wiki/13.-Recipe-Modifiers-%5BAdvanced%5D)
